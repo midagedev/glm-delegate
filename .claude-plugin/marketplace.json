@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-glm-skill",
+  "description": "Delegate implementation and investigation work to GLM-5.3 (z.ai coding plan) as a cheap headless sub-agent via the crush CLI, while the lead Claude session stays orchestration-only.",
+  "owner": {
+    "name": "midagedev",
+    "url": "https://github.com/midagedev"
+  },
+  "plugins": [
+    {
+      "name": "glm-delegate",
+      "description": "Field-tested recipes for driving GLM-5.3 through the crush CLI as an implementation sub-agent: launcher, git-guard hook, measured behavior profile, lead review checklist.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

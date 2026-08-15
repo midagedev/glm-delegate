@@ -1,0 +1,13 @@
+{
+  "name": "glm-delegate",
+  "version": "0.1.0",
+  "description": "Delegate implementation, investigation and numeric-harness work to GLM-5.3 (z.ai coding plan) running headlessly through the crush CLI, while the lead Claude session stays orchestration-only.",
+  "author": {
+    "name": "midagedev",
+    "url": "https://github.com/midagedev"
+  },
+  "homepage": "https://github.com/midagedev/claude-glm-skill",
+  "repository": "https://github.com/midagedev/claude-glm-skill",
+  "license": "MIT",
+  "keywords": ["glm", "glm-5.3", "z.ai", "crush", "delegation", "sub-agent", "orchestration", "token-saving"]
+}
