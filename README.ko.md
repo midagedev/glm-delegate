@@ -13,22 +13,22 @@
 플러그인 마켓플레이스:
 
 ```
-/plugin marketplace add midagedev/claude-glm-skill
-/plugin install glm-delegate@claude-glm-skill
+/plugin marketplace add midagedev/glm-delegate
+/plugin install glm-delegate@glm-delegate
 ```
 
 또는 설치 스크립트(로컬 오버레이를 쓸 거면 이쪽):
 
 ```bash
-git clone https://github.com/midagedev/claude-glm-skill
-cd claude-glm-skill
+git clone https://github.com/midagedev/glm-delegate
+cd glm-delegate
 ./install.sh            # 사용자 스코프: ~/.claude/skills/glm-delegate/
 ./install.sh --project  # 프로젝트 스코프: ./.claude/skills/glm-delegate/
 ```
 
 [Claude Code](https://claude.com/claude-code)와, `zai` 프로바이더 키(z.ai 코딩플랜)가 설정된 `crush` CLI가 필요합니다.
 
-[claude-grok-skill](https://github.com/midagedev/claude-grok-skill)과 짝으로 씁니다: 그 스킬이 설치돼 있으면 공유 구현자 preamble(조사 우선, FAIL-first, 보고 형식)을 앞에 붙이고 이 스킬은 GLM 전용 델타만 실습니다. 단독으로도 동작합니다 — 그때는 스펙이 공유 규칙을 직접 실어야 합니다.
+[grok-delegate](https://github.com/midagedev/grok-delegate)과 짝으로 씁니다: 그 스킬이 설치돼 있으면 공유 구현자 preamble(조사 우선, FAIL-first, 보고 형식)을 앞에 붙이고 이 스킬은 GLM 전용 델타만 실습니다. 단독으로도 동작합니다 — 그때는 스펙이 공유 규칙을 직접 실어야 합니다.
 
 ## 들어 있는 것
 

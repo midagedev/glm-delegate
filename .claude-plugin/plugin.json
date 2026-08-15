@@ -6,8 +6,8 @@
     "name": "midagedev",
     "url": "https://github.com/midagedev"
   },
-  "homepage": "https://github.com/midagedev/claude-glm-skill",
-  "repository": "https://github.com/midagedev/claude-glm-skill",
+  "homepage": "https://github.com/midagedev/glm-delegate",
+  "repository": "https://github.com/midagedev/glm-delegate",
   "license": "MIT",
   "keywords": ["glm", "glm-5.3", "z.ai", "crush", "delegation", "sub-agent", "orchestration", "token-saving"]
 }

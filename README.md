@@ -13,22 +13,22 @@ It is not a wrapper; it is an operating manual with receipts. The behavior profi
 From the plugin marketplace:
 
 ```
-/plugin marketplace add midagedev/claude-glm-skill
-/plugin install glm-delegate@claude-glm-skill
+/plugin marketplace add midagedev/glm-delegate
+/plugin install glm-delegate@glm-delegate
 ```
 
 Or with the install script (preferred if you'll use a local overlay):
 
 ```bash
-git clone https://github.com/midagedev/claude-glm-skill
-cd claude-glm-skill
+git clone https://github.com/midagedev/glm-delegate
+cd glm-delegate
 ./install.sh            # user scope: ~/.claude/skills/glm-delegate/
 ./install.sh --project  # project scope: ./.claude/skills/glm-delegate/
 ```
 
 You'll need [Claude Code](https://claude.com/claude-code) and the `crush` CLI configured with a `zai` provider key (a z.ai coding plan).
 
-Pairs with [claude-grok-skill](https://github.com/midagedev/claude-grok-skill): when that skill is installed, its shared implementer preamble (investigate-first, FAIL-first, report format) is prepended and this skill ships only the GLM-specific delta. Standalone works too — your spec then carries the shared rules itself.
+Pairs with [grok-delegate](https://github.com/midagedev/grok-delegate): when that skill is installed, its shared implementer preamble (investigate-first, FAIL-first, report format) is prepended and this skill ships only the GLM-specific delta. Standalone works too — your spec then carries the shared rules itself.
 
 ## What you get
 
